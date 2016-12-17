@@ -26,4 +26,5 @@
  * [Версаль](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C)
  * [Хофбург](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%A5%D0%BE%D1%84%D0%B1%D1%83%D1%80%D0%B3)
  * [Тадж-Махал](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%A2%D0%B0%D0%B4%D0%B6-%D0%9C%D0%B0%D1%85%D0%B0%D0%BB)
+ * [Альгамбра](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%90%D0%BB%D1%8C%D0%B3%D0%B0%D0%BC%D0%B1%D1%80%D0%B0)
  
