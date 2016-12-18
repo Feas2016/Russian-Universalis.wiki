@@ -32,4 +32,5 @@
  * [Рёан-дзи](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%A0%D1%91%D0%B0%D0%BD-%D0%B4%D0%B7%D0%B8)
  * [Атешгях](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%90%D1%82%D0%B5%D1%88%D0%B3%D1%8F%D1%85)
  * [Тауэр](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%A2%D0%B0%D1%83%D1%8D%D1%80)
+ * [Замок Кастель-дель-Ово](https://github.com/Feas2016/Russian-Universalis/wiki/%D0%97%D0%B0%D0%BC%D0%BE%D0%BA-%D0%9A%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C-%D0%B4%D0%B5%D0%BB%D1%8C-%D0%9E%D0%B2%D0%BE)
  
